@@ -66,7 +66,7 @@ git push -u origin main
 
 4. **Add Environment Variables**
    Click "Environment Variables" and add these (optional - your app has fallbacks):
-   
+
    ```
    VITE_FIREBASE_API_KEY=AIzaSyBJzjBzmPHJxvFBatSmjMlDfd1JtR3XHpE
    VITE_FIREBASE_AUTH_DOMAIN=partner-chat-a1af6.firebaseapp.com
@@ -211,4 +211,3 @@ vercel ls
 # View logs
 vercel logs
 ```
-

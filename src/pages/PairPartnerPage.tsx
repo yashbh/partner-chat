@@ -1,12 +1,10 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { useAuthStore } from "@/store/authStore";
 import { usePartnerStore } from "@/store/partnerStore";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { UserAdd01Icon, ArrowLeft01Icon, CheckmarkCircleIcon } from "@hugeicons/core-free-icons";
 
 export default function PairPartnerPage() {
-    const { user } = useAuthStore();
     const { acceptInvite, loading } = usePartnerStore();
     const [code, setCode] = useState("");
     const [error, setError] = useState<string | null>(null);
